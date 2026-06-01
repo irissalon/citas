@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iris Hair Studio | Agenda tu cita</title>
+  <meta name="description" content="Agenda tu cita en Iris Hair Studio, salón de belleza en Chile. Color, balayage, corte, peinados, tratamientos y más." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --gold:#b89556; --gold2:#d9c08a; --plum:#76506f; --cream:#fbf7ef; --rose:#f4e7e6; --ink:#2c2430; --muted:#766b76; --white:#fff;
+      --shadow:0 24px 70px rgba(55,32,50,.16); --radius:26px;
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Montserrat,Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#fffaf2 0%,#fff 45%,#fbf5ee 100%)}
+    a{text-decoration:none;color:inherit} img{max-width:100%;display:block}.container{width:min(1160px,92%);margin:auto}.badge{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid rgba(184,149,86,.32);background:rgba(255,255,255,.72);border-radius:999px;color:var(--plum);font-weight:700;font-size:13px;box-shadow:0 10px 35px rgba(184,149,86,.13)}
+    .btn{border:0;border-radius:999px;padding:15px 24px;font-weight:800;cursor:pointer;transition:.25s;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:15px}.btn-primary{background:linear-gradient(135deg,var(--plum),#9a6c91);color:white;box-shadow:0 14px 32px rgba(118,80,111,.28)}.btn-primary:hover{transform:translateY(-2px)}.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#302128;box-shadow:0 14px 32px rgba(184,149,86,.28)}.btn-outline{border:1px solid rgba(118,80,111,.22);background:white;color:var(--plum)}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,250,242,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(184,149,86,.16)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:13px;font-weight:800;color:var(--plum)}.brand img{width:55px;height:55px;border-radius:50%;object-fit:cover}.nav-links{display:flex;gap:22px;color:#5c4b58;font-size:14px;font-weight:700}.nav-cta{display:flex;gap:10px}
+    .hero{position:relative;overflow:hidden;padding:70px 0 60px}.hero:before{content:"";position:absolute;right:-170px;top:-120px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(216,192,138,.45),rgba(244,231,230,.2),transparent 65%);z-index:-1}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(46px,6vw,78px);line-height:.95;margin:20px 0 18px;color:#2a1f29;letter-spacing:-1.6px}.hero h1 span{color:var(--plum)}.hero p{font-size:18px;line-height:1.75;color:#625766;max-width:650px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}.trust div{background:rgba(255,255,255,.72);border:1px solid rgba(184,149,86,.15);border-radius:18px;padding:16px;box-shadow:0 14px 35px rgba(45,30,40,.06)}.trust strong{display:block;font-size:22px;color:var(--plum)}.trust span{font-size:12px;color:var(--muted);font-weight:700}.visual{position:relative}.portrait-card{border-radius:34px;padding:14px;background:linear-gradient(145deg,#fff,#f4e7e6);box-shadow:var(--shadow);border:1px solid rgba(184,149,86,.22)}.portrait-card img{border-radius:26px;width:100%;height:650px;object-fit:cover;object-position:center top}.logo-float{position:absolute;left:-24px;bottom:34px;background:rgba(255,255,255,.9);border:1px solid rgba(184,149,86,.22);border-radius:24px;padding:16px;box-shadow:var(--shadow);max-width:220px}.logo-float img{width:90px;height:90px;border-radius:50%;margin:auto}.logo-float p{text-align:center;margin:8px 0 0;font-weight:800;color:var(--plum);font-size:14px}
+    section{padding:78px 0}.section-head{text-align:center;margin-bottom:36px}.section-head h2{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,4vw,58px);line-height:1;margin:0 0 12px;color:#2a1f29}.section-head p{color:var(--muted);line-height:1.7;max-width:720px;margin:auto}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:white;border:1px solid rgba(184,149,86,.18);border-radius:var(--radius);padding:28px;box-shadow:0 18px 45px rgba(45,30,40,.06);position:relative;overflow:hidden}.service:after{content:"";position:absolute;right:-35px;top:-35px;width:100px;height:100px;background:rgba(216,192,138,.18);border-radius:50%}.service .icon{font-size:30px}.service h3{margin:14px 0 8px;color:var(--plum);font-size:20px}.service p{color:var(--muted);line-height:1.65;margin:0;font-size:14px}
+    .booking-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:start}.booking-info{background:linear-gradient(145deg,#fff,#fff6ea);border:1px solid rgba(184,149,86,.22);border-radius:32px;padding:34px;box-shadow:var(--shadow)}.booking-info h2{font-family:'Cormorant Garamond',serif;font-size:48px;line-height:1;margin:0 0 15px}.booking-info p{line-height:1.75;color:var(--muted)}.steps{display:grid;gap:13px;margin-top:22px}.step{display:flex;gap:12px;align-items:flex-start}.step b{background:var(--plum);color:white;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;flex:0 0 28px}.step span{color:#5d515d;line-height:1.45}.form-card{background:white;border-radius:32px;padding:32px;box-shadow:var(--shadow);border:1px solid rgba(184,149,86,.18)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:800;color:#5a4656}input,select,textarea{width:100%;border:1px solid rgba(118,80,111,.18);background:#fffaf7;border-radius:16px;padding:14px 15px;font:inherit;color:var(--ink);outline:none}input:focus,select:focus,textarea:focus{border-color:var(--plum);box-shadow:0 0 0 4px rgba(118,80,111,.08)}textarea{min-height:92px;resize:vertical}.submit-row{margin-top:18px;display:grid;gap:12px}.note{font-size:12px;color:var(--muted);line-height:1.5;text-align:center}.thanks{display:none;margin-top:18px;background:#f7fff6;border:1px solid rgba(64,150,80,.22);border-radius:20px;padding:20px;text-align:center}.thanks h3{margin:0 0 8px;color:#2e7d42}.thanks p{margin:0 0 14px;color:#5c6b5f}.thanks-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+    .why{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.why-card{background:#fff;border-radius:22px;padding:22px;text-align:center;border:1px solid rgba(184,149,86,.16)}.why-card b{font-size:26px}.why-card h3{font-size:16px;color:var(--plum)}.why-card p{font-size:13px;color:var(--muted);line-height:1.55}.cta-band{background:linear-gradient(135deg,#76506f,#a7759c);color:white;border-radius:36px;padding:44px;display:flex;align-items:center;justify-content:space-between;gap:24px;box-shadow:var(--shadow)}.cta-band h2{font-family:'Cormorant Garamond',serif;font-size:48px;line-height:1;margin:0}.cta-band p{opacity:.9;line-height:1.7}.floating-wa{position:fixed;right:18px;bottom:18px;background:#25D366;color:white;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;font-size:30px;box-shadow:0 16px 34px rgba(37,211,102,.35);z-index:20}.footer{text-align:center;padding:34px;color:#766b76;font-size:13px}.footer img{width:70px;border-radius:50%;margin:0 auto 10px}
+    @media(max-width:900px){.nav-links{display:none}.hero-grid,.booking-wrap{grid-template-columns:1fr}.portrait-card img{height:520px}.logo-float{left:12px;bottom:14px}.services{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr}.cta-band{display:block}.form-grid{grid-template-columns:1fr}.nav-cta .btn-outline{display:none}}
+    @media(max-width:560px){.hero{padding:44px 0}.nav{height:70px}.brand img{width:46px;height:46px}.brand span{font-size:14px}.portrait-card img{height:430px}.services,.why,.trust{grid-template-columns:1fr}.form-card,.booking-info{padding:22px;border-radius:24px}.hero-actions .btn{width:100%}.cta-band{padding:28px;border-radius:26px}.cta-band h2{font-size:36px}.logo-float{max-width:170px}.logo-float img{width:62px;height:62px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#inicio"><img src="logo-iris-hair-studio.png" alt="Logo Iris Hair Studio"><span>Iris Hair Studio</span></a>
+      <nav class="nav-links"><a href="#servicios">Servicios</a><a href="#agenda">Agendar</a><a href="#beneficios">Beneficios</a></nav>
+      <div class="nav-cta"><a class="btn btn-outline" href="https://wa.me/56964486510" target="_blank">WhatsApp</a><a class="btn btn-primary" href="#agenda">Agendar cita</a></div>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">✨ Salón de belleza en Chile · Agenda por WhatsApp</div>
+          <h1>Realza tu belleza con un estilo <span>elegante y personalizado</span></h1>
+          <p>En Iris Hair Studio cuidamos cada detalle para que vivas una experiencia premium: asesoría, técnica profesional y resultados pensados para tu rostro, tu estilo y tu personalidad.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#agenda">Reservar mi cita</a><a class="btn btn-gold" href="https://wa.me/56964486510?text=Hola%20Iris%20Hair%20Studio%2C%20quiero%20agendar%20una%20cita" target="_blank">Escribir por WhatsApp</a></div>
+          <div class="trust"><div><strong>Color</strong><span>Tonos y cambios de look</span></div><div><strong>Hair</strong><span>Tratamientos capilares</span></div><div><strong>Beauty</strong><span>Acabado profesional</span></div></div>
+        </div>
+        <div class="visual"><div class="portrait-card"><img src="iris-hair-profesional.png" alt="Profesional de Iris Hair Studio"></div><div class="logo-float"><img src="logo-iris-hair-studio.png" alt="Logo Iris Hair Studio"><p>Agenda fácil, rápida y directa</p></div></div>
+      </div>
+    </section>
+    <section id="servicios">
+      <div class="container">
+        <div class="section-head"><h2>Servicios destacados</h2><p>Selecciona el servicio que deseas y envía tu solicitud de cita directamente por WhatsApp con todos tus datos.</p></div>
+        <div class="services">
+          <div class="service"><div class="icon">🌸</div><h3>Coloración profesional</h3><p>Cambios de tono, retoque de raíz, cobertura de canas y asesoría personalizada.</p></div>
+          <div class="service"><div class="icon">✨</div><h3>Balayage / Iluminaciones</h3><p>Diseños de color modernos, elegantes y adaptados a tu cabello.</p></div>
+          <div class="service"><div class="icon">💆‍♀️</div><h3>Tratamientos capilares</h3><p>Hidratación, nutrición, reparación, keratina y cuidado intensivo.</p></div>
+          <div class="service"><div class="icon">✂️</div><h3>Corte y styling</h3><p>Cortes femeninos, brushing, ondas, peinados y terminación profesional.</p></div>
+          <div class="service"><div class="icon">👑</div><h3>Peinados especiales</h3><p>Looks para eventos, sesiones, reuniones y ocasiones especiales.</p></div>
+          <div class="service"><div class="icon">🪄</div><h3>Asesoría de imagen</h3><p>Recomendaciones para encontrar el estilo que mejor resalte tu belleza.</p></div>
+        </div>
+      </div>
+    </section>
+    <section id="agenda">
+      <div class="container booking-wrap">
+        <div class="booking-info"><div class="badge">Reserva en minutos</div><h2>Agenda tu cita ahora</h2><p>Completa el formulario y se abrirá WhatsApp con toda la información de tu cita lista para enviar a Iris Hair Studio.</p><div class="steps"><div class="step"><b>1</b><span>Elige el servicio que quieres realizarte.</span></div><div class="step"><b>2</b><span>Selecciona fecha y hora preferida.</span></div><div class="step"><b>3</b><span>Envía la solicitud por WhatsApp y espera confirmación.</span></div></div></div>
+        <div class="form-card">
+          <form id="appointmentForm">
+            <div class="form-grid">
+              <div class="field"><label>Nombre completo</label><input id="nombre" type="text" placeholder="Tu nombre" required></div>
+              <div class="field"><label>Teléfono</label><input id="telefono" type="tel" placeholder="Tu WhatsApp" required></div>
+              <div class="field"><label>Servicio</label><select id="servicio" required><option value="">Selecciona un servicio</option><option>Coloración profesional</option><option>Balayage / Iluminaciones</option><option>Keratina</option><option>Botox capilar</option><option>Hidratación / Tratamiento capilar</option><option>Corte y styling</option><option>Peinado especial</option><option>Asesoría de imagen</option><option>Otro servicio</option></select></div>
+              <div class="field"><label>Fecha preferida</label><input id="fecha" type="date" required></div>
+              <div class="field"><label>Hora preferida</label><input id="hora" type="time" required></div>
+              <div class="field"><label>¿Ya eres clienta?</label><select id="cliente"><option>Primera vez</option><option>Sí, ya soy clienta</option></select></div>
+              <div class="field full"><label>Mensaje adicional</label><textarea id="mensaje" placeholder="Ej: quiero cambio de look, tengo el cabello largo, deseo cotizar, etc."></textarea></div>
+            </div>
+            <div class="submit-row"><button class="btn btn-primary" type="submit">Enviar solicitud por WhatsApp</button><p class="note">Al enviar, WhatsApp se abrirá con tus datos. La cita queda sujeta a confirmación del salón.</p></div>
+            <div class="thanks" id="thanksBox"><h3>¡Gracias! Tu solicitud está lista.</h3><p>Presiona el botón para enviar la información por WhatsApp y confirmar disponibilidad.</p><div class="thanks-actions"><a id="finalWhatsapp" class="btn btn-gold" target="_blank">Enviar por WhatsApp</a><a class="btn btn-outline" href="#inicio">Volver al inicio</a></div></div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section id="beneficios"><div class="container"><div class="section-head"><h2>Una experiencia pensada para ti</h2><p>Un espacio femenino, elegante y profesional donde cada servicio se realiza con dedicación.</p></div><div class="why"><div class="why-card"><b>💜</b><h3>Atención personalizada</h3><p>Recomendaciones según tu estilo, rostro y objetivo.</p></div><div class="why-card"><b>🌷</b><h3>Ambiente elegante</h3><p>Un lugar cómodo para relajarte y disfrutar el proceso.</p></div><div class="why-card"><b>✨</b><h3>Resultados cuidados</h3><p>Técnicas profesionales para un acabado bonito y saludable.</p></div><div class="why-card"><b>📲</b><h3>Agenda rápida</h3><p>Solicita tu hora directo por WhatsApp en segundos.</p></div></div></div></section>
+    <section><div class="container"><div class="cta-band"><div><h2>Tu próximo look empieza aquí</h2><p>Reserva tu cita y recibe atención directa por WhatsApp.</p></div><a class="btn btn-gold" href="#agenda">Agendar ahora</a></div></div></section>
+  </main>
+  <a class="floating-wa" href="https://wa.me/56964486510?text=Hola%20Iris%20Hair%20Studio%2C%20quiero%20agendar%20una%20cita" target="_blank" aria-label="WhatsApp">☘</a>
+  <footer class="footer"><img src="logo-iris-hair-studio.png" alt="Iris Hair Studio"><div>© Iris Hair Studio · Salón de belleza en Chile</div></footer>
+  <script>
+    const WHATSAPP_NUMBER = '56964486510';
+    const form = document.getElementById('appointmentForm');
+    const thanksBox = document.getElementById('thanksBox');
+    const finalWhatsapp = document.getElementById('finalWhatsapp');
+    function buildWhatsAppUrl(){
+      const nombre = document.getElementById('nombre').value.trim();
+      const telefono = document.getElementById('telefono').value.trim();
+      const servicio = document.getElementById('servicio').value;
+      const fecha = document.getElementById('fecha').value;
+      const hora = document.getElementById('hora').value;
+      const cliente = document.getElementById('cliente').value;
+      const mensaje = document.getElementById('mensaje').value.trim();
+      const texto = `Hola Iris Hair Studio, quiero agendar una cita.%0A%0A`+
+        `Nombre: ${nombre}%0A`+
+        `Teléfono: ${telefono}%0A`+
+        `Servicio: ${servicio}%0A`+
+        `Fecha preferida: ${fecha}%0A`+
+        `Hora preferida: ${hora}%0A`+
+        `Tipo de clienta: ${cliente}%0A`+
+        `Mensaje adicional: ${mensaje || 'Sin mensaje adicional'}%0A%0A`+
+        `Quedo atenta a confirmación. Gracias.`;
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${texto}`;
+    }
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const url = buildWhatsAppUrl();
+      finalWhatsapp.href = url;
+      thanksBox.style.display = 'block';
+      thanksBox.scrollIntoView({behavior:'smooth', block:'center'});
+      setTimeout(()=>{ window.open(url, '_blank'); }, 500);
+    });
+  </script>
+</body>
+</html>
